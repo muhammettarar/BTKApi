@@ -1,0 +1,372 @@
+2024-08-05 15:52:51.4045 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-05 15:52:51.4405 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-05 15:52:51.4496 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-05 15:52:51.4582 Info Configuration initialized.
+2024-08-05 15:53:28.6587 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-05 15:53:28.6740 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-05 15:53:28.6812 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-05 15:53:28.6812 Info Configuration initialized.
+2024-08-05 15:56:33.2545 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-05 15:56:33.2700 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-05 15:56:33.2700 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-05 15:56:33.2879 Info Configuration initialized.
+2024-08-05 16:02:59.9512 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-05 16:02:59.9664 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-05 16:02:59.9733 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-05 16:02:59.9733 Info Configuration initialized.
+2024-08-05 16:03:42.4581 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-05 16:03:42.4731 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-05 16:03:42.4731 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-05 16:03:42.4887 Info Configuration initialized.
+2024-08-05 16:06:31.2323 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-05 16:06:31.2472 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-05 16:06:31.2544 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-05 16:06:31.2544 Info Configuration initialized.
+2024-08-14 23:16:40.1866 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-14 23:16:40.2232 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-14 23:16:40.2232 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-14 23:16:40.2400 Info Configuration initialized.
+2024-08-14 23:18:04.1461 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-14 23:18:04.1461 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-14 23:18:04.1651 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-14 23:18:04.1651 Info Configuration initialized.
+2024-08-14 23:20:41.1434 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-14 23:20:41.1568 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-14 23:20:41.1646 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-14 23:20:41.1646 Info Configuration initialized.
+2024-08-14 23:21:29.1698 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-14 23:21:29.1848 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-14 23:21:29.1914 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-14 23:21:29.1914 Info Configuration initialized.
+2024-08-14 23:22:08.7163 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-14 23:22:08.7310 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-14 23:22:08.7310 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-14 23:22:08.7470 Info Configuration initialized.
+2024-08-15 00:05:54.2362 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:05:54.2737 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:05:54.2737 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:05:54.2902 Info Configuration initialized.
+2024-08-15 00:06:20.1248 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:06:20.1397 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:06:20.1465 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:06:20.1465 Info Configuration initialized.
+2024-08-15 00:08:18.8873 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:08:18.8973 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:08:18.8973 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:08:18.9108 Info Configuration initialized.
+2024-08-15 00:08:34.7156 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:08:34.7264 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:08:34.7264 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:08:34.7397 Info Configuration initialized.
+2024-08-15 00:09:19.6078 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:09:19.6232 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:09:19.6298 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:09:19.6298 Info Configuration initialized.
+2024-08-15 00:09:36.1409 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:09:36.1510 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:09:36.1510 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:09:36.1644 Info Configuration initialized.
+2024-08-15 00:11:38.7920 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:11:38.8026 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:11:38.8026 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:11:38.8168 Info Configuration initialized.
+2024-08-15 00:38:50.8489 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:38:50.8990 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:38:50.8990 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:38:50.9137 Info Configuration initialized.
+2024-08-15 00:39:47.0444 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:39:47.0591 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:39:47.0674 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:39:47.0674 Info Configuration initialized.
+2024-08-15 00:40:13.1482 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:40:13.1482 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:40:13.1658 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:40:13.1658 Info Configuration initialized.
+2024-08-15 00:40:33.3959 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 00:40:33.3959 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 00:40:33.4147 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 00:40:33.4147 Info Configuration initialized.
+2024-08-15 01:00:34.2292 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:00:34.2397 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:00:34.2397 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:00:34.2397 Info Configuration initialized.
+2024-08-15 01:01:01.5446 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:01:01.5553 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:01:01.5553 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:01:01.5694 Info Configuration initialized.
+2024-08-15 01:01:55.2178 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:01:55.2338 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:01:55.2413 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:01:55.2413 Info Configuration initialized.
+2024-08-15 01:02:16.4926 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:02:16.5068 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:02:16.5068 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:02:16.5248 Info Configuration initialized.
+2024-08-15 01:04:06.1442 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:04:06.1549 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:04:06.1611 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:04:06.1611 Info Configuration initialized.
+2024-08-15 01:04:23.2008 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:04:23.2111 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:04:23.2111 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:04:23.2245 Info Configuration initialized.
+2024-08-15 01:09:46.2277 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:09:46.2384 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:09:46.2384 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:09:46.2384 Info Configuration initialized.
+2024-08-15 01:10:57.2804 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:10:57.2928 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:10:57.2928 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:10:57.3081 Info Configuration initialized.
+2024-08-15 01:26:13.3407 Info AppDomain Shutting down. LogFactory closing...
+2024-08-15 01:26:13.3473 Info LogFactory has been closed.
+2024-08-15 01:47:31.5979 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:47:31.6138 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:47:31.6138 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:47:31.6297 Info Configuration initialized.
+2024-08-15 01:47:45.2866 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:47:45.2999 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:47:45.3069 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:47:45.3069 Info Configuration initialized.
+2024-08-15 01:49:46.7705 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-15 01:49:46.7844 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-15 01:49:46.7913 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-15 01:49:46.7913 Info Configuration initialized.
+2024-08-16 19:46:47.5538 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-16 19:46:47.5876 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-16 19:46:47.5876 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-16 19:46:47.6044 Info Configuration initialized.
+2024-08-16 19:50:52.0401 Info AppDomain Shutting down. LogFactory closing...
+2024-08-16 19:50:52.0401 Info LogFactory has been closed.
+2024-08-16 19:50:54.8269 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-16 19:50:54.8433 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-16 19:50:54.8508 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-16 19:50:54.8508 Info Configuration initialized.
+2024-08-16 19:58:56.6393 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-16 19:58:56.6557 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-16 19:58:56.6638 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-16 19:58:56.6638 Info Configuration initialized.
+2024-08-16 20:04:11.7668 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-16 20:04:11.7849 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-16 20:04:11.7849 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-16 20:04:11.8024 Info Configuration initialized.
+2024-08-16 20:05:17.9035 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-16 20:05:17.9204 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-16 20:05:17.9288 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-16 20:05:17.9288 Info Configuration initialized.
+2024-08-16 20:09:59.8881 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-16 20:09:59.9044 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-16 20:09:59.9118 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-16 20:09:59.9118 Info Configuration initialized.
+2024-08-16 20:12:59.5999 Info AppDomain Shutting down. LogFactory closing...
+2024-08-16 20:12:59.5999 Info LogFactory has been closed.
+2024-08-17 02:21:27.6179 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-17 02:21:27.6552 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-17 02:21:27.6625 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-17 02:21:27.6625 Info Configuration initialized.
+2024-08-17 02:23:54.0522 Info AppDomain Shutting down. LogFactory closing...
+2024-08-17 02:23:54.0522 Info LogFactory has been closed.
+2024-08-17 02:24:43.4380 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-17 02:24:43.4601 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-17 02:24:43.4601 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-17 02:24:43.4790 Info Configuration initialized.
+2024-08-17 02:30:05.4669 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-17 02:30:05.4828 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-17 02:30:05.4897 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-17 02:30:05.4897 Info Configuration initialized.
+2024-08-17 02:30:44.4685 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-17 02:30:44.4865 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-17 02:30:44.4963 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-17 02:30:44.5084 Info Configuration initialized.
+2024-08-17 02:31:17.5255 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-17 02:31:17.5404 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-17 02:31:17.5404 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-17 02:31:17.5571 Info Configuration initialized.
+2024-08-17 03:19:36.4626 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-17 03:19:36.4969 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-17 03:19:36.5044 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-17 03:19:36.5044 Info Configuration initialized.
+2024-08-20 01:49:28.9870 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-20 01:49:29.0205 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-20 01:49:29.0205 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-20 01:49:29.0374 Info Configuration initialized.
+2024-08-20 01:51:40.9916 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-20 01:51:41.0060 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-20 01:51:41.0060 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-20 01:51:41.0219 Info Configuration initialized.
+2024-08-20 01:51:48.7436 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-20 01:51:48.7542 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-20 01:51:48.7542 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-20 01:51:48.7542 Info Configuration initialized.
+2024-08-20 01:51:50.7609 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-20 01:51:50.7794 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-20 01:51:50.7882 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-20 01:51:50.7882 Info Configuration initialized.
+2024-08-20 01:52:16.1716 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-20 01:52:16.1826 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-20 01:52:16.1826 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-20 01:52:16.1967 Info Configuration initialized.
+2024-08-29 23:54:10.4354 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-29 23:54:10.4727 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-29 23:54:10.4727 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-29 23:54:10.4898 Info Configuration initialized.
+2024-08-29 23:54:46.8635 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-29 23:54:46.8788 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-29 23:54:46.8872 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-29 23:54:46.9025 Info Configuration initialized.
+2024-08-29 23:55:46.8601 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-29 23:55:46.8773 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-29 23:55:46.8860 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-29 23:55:46.8951 Info Configuration initialized.
+2024-08-29 23:56:49.5420 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-29 23:56:49.5574 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-29 23:56:49.5574 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-29 23:56:49.5733 Info Configuration initialized.
+2024-08-30 00:01:20.6674 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-30 00:01:20.6827 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-30 00:01:20.6827 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-30 00:01:20.6984 Info Configuration initialized.
+2024-08-30 00:02:22.1426 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-30 00:02:22.1684 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-30 00:02:22.1783 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-30 00:02:22.1783 Info Configuration initialized.
+2024-08-30 00:05:55.9502 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-30 00:05:55.9664 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-30 00:05:55.9743 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-30 00:05:55.9743 Info Configuration initialized.
+2024-08-30 00:07:06.1373 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-30 00:07:06.1544 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-30 00:07:06.1619 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-30 00:07:06.1619 Info Configuration initialized.
+2024-08-30 00:08:38.5245 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-30 00:08:38.5381 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-30 00:08:38.5381 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-30 00:08:38.5533 Info Configuration initialized.
+2024-08-30 00:09:15.3716 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-30 00:09:15.3874 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-30 00:09:15.3950 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-30 00:09:15.3950 Info Configuration initialized.
+2024-08-30 00:11:19.6813 Info AppDomain Shutting down. LogFactory closing...
+2024-08-30 00:11:19.6813 Info LogFactory has been closed.
+2024-08-30 02:29:26.3035 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-30 02:29:26.3391 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-30 02:29:26.3471 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-30 02:29:26.3471 Info Configuration initialized.
+2024-08-31 01:48:01.0341 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 01:48:01.0706 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 01:48:01.0706 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 01:48:01.0865 Info Configuration initialized.
+2024-08-31 01:51:41.3863 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 01:51:41.4031 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 01:51:41.4111 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 01:51:41.4111 Info Configuration initialized.
+2024-08-31 01:51:47.1916 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 01:51:47.2073 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 01:51:47.2073 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 01:51:47.2238 Info Configuration initialized.
+2024-08-31 01:52:40.6662 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 01:52:40.6825 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 01:52:40.6825 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 01:52:40.6992 Info Configuration initialized.
+2024-08-31 01:54:44.8937 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 01:54:44.9083 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 01:54:44.9156 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 01:54:44.9156 Info Configuration initialized.
+2024-08-31 01:58:48.3262 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 01:58:48.3416 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 01:58:48.3482 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 01:58:48.3482 Info Configuration initialized.
+2024-08-31 02:00:06.7230 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 02:00:06.7387 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 02:00:06.7387 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 02:00:06.7556 Info Configuration initialized.
+2024-08-31 02:00:23.3978 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 02:00:23.4175 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 02:00:23.4267 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 02:00:23.4267 Info Configuration initialized.
+2024-08-31 02:01:32.7766 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 02:01:32.7919 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 02:01:32.7919 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 02:01:32.8080 Info Configuration initialized.
+2024-08-31 02:10:23.3696 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 02:10:23.3854 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 02:10:23.3854 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 02:10:23.4007 Info Configuration initialized.
+2024-08-31 02:12:38.2254 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 02:12:38.2414 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 02:12:38.2414 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 02:12:38.2575 Info Configuration initialized.
+2024-08-31 02:15:47.9646 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 02:15:47.9797 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 02:15:47.9797 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 02:15:47.9964 Info Configuration initialized.
+2024-08-31 02:17:25.1010 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 02:17:25.1150 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 02:17:25.1150 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 02:17:25.1305 Info Configuration initialized.
+2024-08-31 02:18:57.5200 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 02:18:57.5355 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 02:18:57.5355 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 02:18:57.5355 Info Configuration initialized.
+2024-08-31 04:11:16.6733 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 04:11:16.7074 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 04:11:16.7074 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 04:11:16.7074 Info Configuration initialized.
+2024-08-31 04:13:32.1989 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 04:13:32.2145 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 04:13:32.2244 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 04:13:32.2388 Info Configuration initialized.
+2024-08-31 04:39:50.3698 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 04:39:50.3849 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 04:39:50.3849 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 04:39:50.4019 Info Configuration initialized.
+2024-08-31 04:54:20.8823 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-08-31 04:54:20.9068 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-08-31 04:54:20.9168 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-08-31 04:54:20.9273 Info Configuration initialized.
+2024-09-01 15:45:11.4127 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-01 15:45:11.4470 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-01 15:45:11.4470 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-01 15:45:11.4635 Info Configuration initialized.
+2024-09-01 16:22:59.9913 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-01 16:23:00.0105 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-01 16:23:00.0105 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-01 16:23:00.0278 Info Configuration initialized.
+2024-09-01 16:24:45.4022 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-01 16:24:45.4176 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-01 16:24:45.4176 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-01 16:24:45.4332 Info Configuration initialized.
+2024-09-01 16:26:44.5697 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-01 16:26:44.5859 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-01 16:26:44.5859 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-01 16:26:44.6073 Info Configuration initialized.
+2024-09-01 16:47:20.7410 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-01 16:47:20.7582 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-01 16:47:20.7582 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-01 16:47:20.7755 Info Configuration initialized.
+2024-09-01 16:49:53.5846 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-01 16:49:53.6011 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-01 16:49:53.6011 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-01 16:49:53.6195 Info Configuration initialized.
+2024-09-01 16:51:28.3944 Info AppDomain Shutting down. LogFactory closing...
+2024-09-01 16:51:28.4015 Info LogFactory has been closed.
+2024-09-02 15:57:26.6826 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-02 15:57:26.7190 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-02 15:57:26.7270 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-02 15:57:26.7270 Info Configuration initialized.
+2024-09-02 15:58:48.4374 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-02 15:58:48.4534 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-02 15:58:48.4613 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-02 15:58:48.4613 Info Configuration initialized.
+2024-09-02 16:01:20.6673 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-02 16:01:20.6834 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-02 16:01:20.6834 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-02 16:01:20.6994 Info Configuration initialized.
+2024-09-03 20:55:22.0762 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-03 20:55:22.1125 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-03 20:55:22.1207 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-03 20:55:22.1299 Info Configuration initialized.
+2024-09-03 21:00:43.4663 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2024-09-03 21:00:43.4805 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.2.2526. Product version: 5.3.2+8d52d4f3fcdbd84beae3442e1fdc8125598ed81f. GlobalAssemblyCache: False
+2024-09-03 21:00:43.4805 Info Validating config: TargetNames=logfile, ConfigItems=12, FilePath=C:\Users\Administrator\source\repos\BTKApi\APIUI\nlog.config
+2024-09-03 21:00:43.4958 Info Configuration initialized.
